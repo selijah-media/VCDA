@@ -59,3 +59,22 @@ details{scroll-margin-top:70px}
 .ovbody .vv>.yt{flex:none}
 .split2{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
 @media(max-width:900px){.split2{grid-template-columns:1fr}.pv.tall{height:75vh}}
+
+/* v3 additions */
+.page.wide{max-width:1500px}
+.res .btn{min-width:112px;text-align:center}
+.tb .tbdl{background:var(--yellow);color:var(--navy);border-radius:8px;padding:7px 11px;font-weight:600;font-size:.9rem;text-decoration:none}
+.col{min-width:0}.col>*+*{margin-top:14px}
+.split2 .pv.tall{height:calc(100vh - 110px);min-height:480px}
+.split2>.col:last-child:not(.sl){}
+.stick>.sl{position:sticky;top:70px;align-self:start}
+.tabs{display:flex;gap:8px;margin:0 0 12px}
+.tab{flex:1;background:#fff;border:2px solid var(--line);border-radius:10px;padding:10px;font:inherit;font-weight:700;cursor:pointer}
+.tab.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.panel[hidden]{display:none}
+.crit-wrap{overflow-x:auto}
+table.crit{border-collapse:collapse;width:100%;margin:8px 0 12px;font-size:.95rem;background:#fff}
+.crit td,.crit th{border:1px solid var(--navy);padding:8px 10px;vertical-align:top;text-align:left}
+.crit th{background:var(--navy);color:var(--yellow)}
+.crit td:first-child{font-weight:700;background:var(--yellow);width:20%}
+@media(max-width:900px){.stick>.sl{position:static}.split2 .pv.tall{height:75vh}}
