@@ -57,7 +57,7 @@ function openViewer(i){
 /* ---------- page pieces ---------- */
 const LBL={pdf:'View',video:'Watch',youtube:'Watch',image:'View'};
 function resRow(i){return h('div',{class:'res'},h('div',{class:'t'},i.t,i.d&&h('small',{},i.d)),i.k==='link'?h('a',{class:'btn blue',href:i.url,target:'_blank',rel:'noopener'},'Open link ↗'):i.k==='file'?null:h('button',{class:'btn blue',onclick:()=>openViewer(i)},LBL[i.k]),dlBtns(i))}
-function accItem(i){const b=h('div',{class:'body'}),d=h('details',{},h('summary',{},i.t),b);let m=0;d.addEventListener('toggle',()=>{if(d.open&&!m){m=1;b.append(mount(i.media),h('div',{class:'btnrow'},i.view&&h('button',{class:'btn blue',onclick:()=>openViewer(i.view)},'View task sheet'),dlBtns(i.view||i)))}});return d}
+function accItem(i){const b=h('div',{class:'body'}),d=h('details',{},h('summary',{},i.t),b);let m=0;d.addEventListener('toggle',()=>{if(d.open)setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),60);if(d.open&&!m){m=1;b.append(mount(i.media),h('div',{class:'btnrow'},i.view&&h('button',{class:'btn blue',onclick:()=>openViewer(i.view)},'View task sheet'),dlBtns(i.view||i)))}});return d}
 const R={
  cards:b=>h('div',{class:'cards'},b.items.map(i=>h('a',{class:'tile',href:i.href},h('h2',{},i.t),i.d&&h('p',{},i.d)))),
  group:b=>h('h2',{class:'grp'},b.tt),text:b=>h('p',{html:b.html}),

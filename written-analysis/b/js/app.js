@@ -6,9 +6,9 @@ const q=(t,rows,extra="")=>`<h3>${t}</h3>${extra}${grid(rows)}`;
 
 function bar(){
  return `<div class="bar"><span class="brand">*** VCD Poster Analysis ***</span>
- <a class="btn" href="index.html">Home</a>
+ <a class="btn" href="../../written-analysis.html">Home</a>
  <a class="btn blue" href="../../index.html">Main menu</a>
- ${document.body.dataset.page==="poster"?'<a class="btn blue" href="index.html#posters">Choose a different poster</a>':""}
+ ${document.body.dataset.page!=="home"?'<a class="btn blue" href="index.html#posters">Choose a different poster</a>':""}
  <a class="btn ghost" href="sample.html">Sample response</a>
  <a class="btn ghost" href="criteria.html">Criteria</a>
  ${document.body.dataset.page==="poster"?'<button class="btn" onclick="window.print()">Print this guide</button>':""}</div>`;
